@@ -13,7 +13,7 @@ export const profile = {
   phone: "+91-7382732428",
   resume: "/Kunal_Kosala_Resume.pdf", // put the PDF in the /public folder
   links: [
-    { name: "LinkedIn", url: "#" },
+    { name: "LinkedIn", url: "www.linkedin.com/in/kunalkosala" },
     { name: "GitHub", url: "#" },
     { name: "Email", url: "mailto:kosalakunal538@gmail.com" },
   ],
