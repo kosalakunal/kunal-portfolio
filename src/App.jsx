@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { profile, stats, work, expertise, wins  } from "./Portfoli";
+import { profile, stats, work, expertise, wins  } from "./Portfolio";
 
 export default function App() {
   const [theme, setTheme] = useState(
