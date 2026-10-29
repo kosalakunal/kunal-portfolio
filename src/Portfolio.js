@@ -12,9 +12,9 @@ export const profile = {
   email: "kosalakunal538@gmail.com",
   phone: "+91-7382732428",
   resume: "/Kunal_Kosala_Resume.pdf", // put the PDF in the /public folder
-  links: [
-    { name: "LinkedIn", url: "www.linkedin.com/in/kunalkosala" },
-    { name: "GitHub", url: "#" },
+    links: [
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/kunalkosala" },
+    { name: "GitHub", url: "https://github.com/kosalakunal" },
     { name: "Email", url: "mailto:kosalakunal538@gmail.com" },
   ],
 };
