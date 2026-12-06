@@ -99,3 +99,7 @@ footer{padding-block:32px;color:var(--mut);border-top:1px solid var(--line)}
 }
 @media(max-width:380px){.pill{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--fg);color:var(--bg);padding:12px 22px;border-radius:99px;font-weight:500;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:30}
+.toast.show{opacity:1;transform:translate(-50%,0)}

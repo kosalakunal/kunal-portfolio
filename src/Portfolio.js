@@ -14,10 +14,8 @@ export const profile = {
   location: "Hyderabad, India",
   email: "kosalakunal538@gmail.com",
   resume: "/Kunal_Kosala_Resume.pdf", // put the PDF in the /public folder
-    links: [
+  links: [
     { name: "LinkedIn", url: "https://www.linkedin.com/in/kunalkosala" },
-    { name: "GitHub", url: "https://github.com/kosalakunal" },
-    { name: "Email", url: "mailto:kosalakunal538@gmail.com" },
   ],
 };
 

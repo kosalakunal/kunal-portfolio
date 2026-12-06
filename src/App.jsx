@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-// import { profile } from "./Portfolio";
 import { profile, stats, experience, work, expertise, wins, education } from "./Portfolio";
+
 const getInitialTheme = () => {
   try {
     const saved = localStorage.getItem("theme");
@@ -47,6 +47,17 @@ export default function App() {
       setTimeout(() => setCopied(false), 2000);
     } catch {
       window.location.href = `mailto:${profile.email}`;
+    }
+  };
+
+  // mailto: does nothing on devices with no mail app, so also copy the address.
+  const onMailClick = async () => {
+    try {
+      await navigator.clipboard.writeText(profile.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    } catch {
+      /* clipboard blocked; mailto still tries to open */
     }
   };
 
@@ -112,7 +123,7 @@ export default function App() {
                 </li>
               ))}
               <li>
-                <a href={`mailto:${profile.email}`}>Email<span aria-hidden="true">↗</span></a>
+                <a href={`mailto:${profile.email}`} onClick={onMailClick}>Email<span aria-hidden="true">↗</span></a>
               </li>
             </ul>
           </div>
@@ -184,15 +195,18 @@ export default function App() {
         <section id="contact" className="block contact">
           <h2 className="title">Let’s talk</h2>
           <p className="lead">I’m open to frontend and Power Platform roles. The fastest way to reach me is email.</p>
-          <a className="mail" href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a className="mail" href={`mailto:${profile.email}`} onClick={onMailClick}>{profile.email}</a>
           <div className="cta">
             <button className="btn" onClick={copyEmail}>Copy email</button>
             <a className="btn ghost" href={profile.resume} target="_blank" rel="noreferrer">Download resume</a>
-            <span className="muted" role="status" aria-live="polite">{copied ? "Email copied" : ""}</span>
           </div>
           <p className="muted loc">{profile.location}</p>
         </section>
       </main>
+
+      <div className={`toast${copied ? " show" : ""}`} role="status" aria-live="polite">
+        {copied ? "Email copied to clipboard" : ""}
+      </div>
 
       <footer>© {new Date().getFullYear()} {profile.first} {profile.last}</footer>
     </>
