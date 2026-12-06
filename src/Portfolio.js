@@ -1,5 +1,6 @@
 // All portfolio content lives here. Edit this file to update the site.
 // Links left as "" are hidden automatically, so you never ship a dead link.
+// To show GitHub, add: { name: "GitHub", url: "https://github.com/your-username" },
 
 export const profile = {
   first: "KUNAL",

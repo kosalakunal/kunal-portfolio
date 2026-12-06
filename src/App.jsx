@@ -68,7 +68,7 @@ export default function App() {
       <a className="skip" href="#main">Skip to content</a>
 
       <header className="nav">
-        <span className="pill"><i className="dot" aria-hidden="true" /> Open to new opportunities</span>
+        <span className="pill"><i className="dot" aria-hidden="true" /><span className="long">Open to new opportunities</span><span className="short">Open to work</span></span>
 
         <nav aria-label="Primary" className={menuOpen ? "open" : ""} id="primary-nav">
           {NAV.map((n) => (
